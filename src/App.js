@@ -15,11 +15,16 @@ import Features from './pages/features';
 import Team from './pages/team';
 import Blog from './pages/blog';
 import Contact from './pages/contact';
+import Wallet from './pages/wallet/wallet';
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <Home />,
+  },
+    {
+    path: "/wallet",
+    element: <Wallet />,
   },
   {
     path: "/services",
@@ -54,7 +59,10 @@ const router = createBrowserRouter([
 function App() {
 
   return (
+    <>
     <RouterProvider router={router} />
+    
+    </>
   );
 }
 

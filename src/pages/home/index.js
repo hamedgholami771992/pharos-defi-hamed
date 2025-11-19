@@ -11,6 +11,7 @@ import TeamSection from "../../components/team";
 import ContactSection from "../../components/contact";
 import ClientSection from "../../components/client";
 import Footer from "../../components/footer";
+import Wallet from "../wallet/wallet";
 
 function Home() {
 	return (
